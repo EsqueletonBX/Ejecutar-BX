@@ -4,7 +4,7 @@
 
 Alternativa gratis al Ejecutar de Windows, para Windows 10 y 11 de 64 bits. En español e inglés y sin publicidad.
 
-**[Descargar la última versión](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe)** | [Versiones anteriores](../../releases) | [Página](https://esqueletonbxapp.netlify.app/ejecutar.html)
+**[Descargar la última versión](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe)** | [Versiones anteriores](../../releases) | [Página](https://esqueletonbx.github.io/ejecutar.html)
 
 ![Ejecutar Moderno con lo que se abrió hace poco: la calculadora, una carpeta y otros programas](img/ejec1.webp)
 
