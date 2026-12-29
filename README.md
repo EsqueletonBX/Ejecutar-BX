@@ -29,12 +29,12 @@ Mientras escribís aparecen tus comandos, tus programas y los comandos de Window
 
 ## Qué podés cambiar en Ajustes
 
-Las capturas están en tema oscuro con el color celeste, pero cada uno lo deja a su gusto. Ajustes se abre con el botón de arriba a la derecha.
+Las capturas están en tema oscuro con el color verde, pero cada uno lo deja a su gusto. Ajustes se abre con el botón de arriba a la derecha.
 
 - **Comandos propios.** Crear, cambiar y borrar tus comandos.
 - **Atajo y arranque.** Iniciar con Windows para que Win+R lo abra, el ícono en la bandeja, usar Calculadora, Bloc y Grabadora BX para calc, notepad y grabadora, recordar lo que ejecutás y buscar en internet lo que no es un comando.
 - **Ejecutar de Windows.** Abrir el cuadro original cuando lo necesites.
-- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los siete que trae (celeste, menta, violeta, rosa, naranja, rojo y amarillo). Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
+- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
 - **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, y las animaciones.
 - **Idioma y actualizaciones.** Español o inglés, y cada cuánto busca una versión nueva.
 
@@ -91,7 +91,7 @@ Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 
 ## Firma y privacidad
 
-[Code signing policy (política de firma)](https://esqueletonbx.github.io/firma.html) · [Política de privacidad](https://esqueletonbx.github.io/privacidad.html)
+[Firma digital](https://esqueletonbx.github.io/firma.html) · [Política de privacidad](https://esqueletonbx.github.io/privacidad.html)
 
 ## Los otros programas
 
