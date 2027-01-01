@@ -34,8 +34,8 @@ Las capturas están en tema oscuro con el color verde, pero cada uno lo deja a s
 - **Comandos propios.** Crear, cambiar y borrar tus comandos.
 - **Atajo y arranque.** Iniciar con Windows para que Win+R lo abra, el ícono en la bandeja, usar Calculadora, Bloc y Grabadora BX para calc, notepad y grabadora, recordar lo que ejecutás y buscar en internet lo que no es un comando.
 - **Ejecutar de Windows.** Abrir el cuadro original cuando lo necesites.
-- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
-- **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, y las animaciones.
+- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el tono del fondo y el origen del efecto.
+- **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, la letra más gruesa y qué tan gruesa (semi negrita, negrita o extra negrita), el tamaño de la letra y las animaciones.
 - **Idioma y actualizaciones.** Español o inglés, y cada cuánto busca una versión nueva.
 
 ## Cómo se instala
